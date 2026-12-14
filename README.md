@@ -3,7 +3,7 @@ aplicação web simples e interativa desenvolvida Python com streamlit para cons
 
 acesse o aplicativo online aqui: https://cep-finder-tais.streamlit.app/
 
-funcionalidades:
+FUNCIONALIDADES:
 Busca instantÂnea de endereços digitando apenas os 8 números do CEP
         retorno organizado com:
         Rua (Lougradouro)
