@@ -16,3 +16,4 @@ interface web limpa e acessível diretamente pelo navegador
          streamlit: framework utilizado para criar a interface web e hospedar a aplicação.
          requests: biblioteca para realizar as requisições HTTP e API
          ViaCEP: API gratuita para consulta de Códigos de Endereçamento Postal do Brasil.
+AUTORA: Desenvolvido por Taís de Jesus Rodrigues
